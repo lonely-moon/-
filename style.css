@@ -1,0 +1,102 @@
+/* --- 1. 全体のレイアウト設定（背景：ネオン系の鮮やかなパープル） --- */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #6c5ce7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* --- 2. カードのコンテナ（枠組み：鮮やかなイエロー） --- */
+.card {
+    background-color: #ffeaa7;
+    padding: 30px 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width:320px;
+}
+
+/*--見出しと数字のスタイル--*/
+h1{
+font-size: 20px;
+color: #2d2436;
+margin-top: 0;
+margin-bottom: 20px;
+}
+
+#count {
+    font-size: 64px;
+    font-weight: bold;
+    margin: 20px 0;
+    transition: color 0.3s ease;
+}
+
+#count {
+    font-size: 64px;
+    font-weight: bold;
+    margin: 20px 0;
+    transition: color 0.3s ease;
+}
+
+/*--ボタンの共通スタイル--*/
+.button-group {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+button {
+    font-size:16px;
+    font-weight:bold;
+    padding:12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor:pointer;
+    transition: all 0.2s ease;
+}
+
+/*--各ボタン固有の色(派手な原色系)--*/
+/*--+1ボタン */
+#increaseBtn {
+    background-color: #00b894;
+    color: white;
+}
+/* -1ボタン*/
+#decreaseBtn {
+    background-color: #e17055;
+    color: white;
+}
+
+/* リセットボタン*/
+#resetBtn {
+    background-color: #e84393;
+    color: white;
+}
+
+/*マウスを乗せた時の動き*/
+button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* ボタンを押した瞬間の動き */
+button:active {
+    transform: translateY(0);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
